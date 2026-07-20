@@ -18,7 +18,7 @@ function MoodMatcher({ onMovieRecommendation }) {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/mood-matcher",
+                "/api/mood-matcher",
                 {
                     method: "POST",
                     headers: {
