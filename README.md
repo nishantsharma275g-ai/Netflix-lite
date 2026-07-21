@@ -4,11 +4,7 @@ A performance-focused movie discovery SPA built with **React.js**, **Vite**, and
 
 ## 🚀 Live Demo
 
-Add your deployed project URL here:
-
-```text
-Coming soon
-```
+netflix-lite-l55p.onrender.com
 
 ## ✨ Features
 
@@ -34,7 +30,7 @@ The search input uses **500ms debouncing** to avoid making an API request for ev
 User types
     ↓
 Wait 500ms
-    ↓
+    ↓'
 Search request
     ↓
 Display results
